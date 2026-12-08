@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths>
+    <files-path name="prism_downloads" path="downloads/" />
+    <cache-path name="prism_cache" path="." />
+</paths>

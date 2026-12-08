@@ -1,0 +1,194 @@
+<resources>
+    <string name="app_name">پریزم DM</string>
+    <string name="nav_downloads">دانلودها</string>
+    <string name="nav_grabber">مرورگر</string>
+    <string name="nav_telemetry">آمار شبکه</string>
+    <string name="nav_settings">موتور</string>
+
+    <!-- Actions -->
+    <string name="action_add_download">دانلود جدید</string>
+    <string name="action_batch_add">افزودن گروهی</string>
+    <string name="action_pause">توقف</string>
+    <string name="action_resume">ادامه</string>
+    <string name="action_retry">تلاش مجدد</string>
+    <string name="action_cancel">لغو</string>
+    <string name="action_delete">حذف</string>
+    <string name="action_open">باز کردن فایل</string>
+    <string name="action_open_short">باز کردن</string>
+    <string name="action_share">اشتراک‌گذاری</string>
+    <string name="action_export">ذخیره در دانلودها</string>
+    <string name="action_verify_hash">بررسی SHA-256</string>
+    <string name="action_prioritize">اولویت بالا</string>
+    <string name="action_prioritize_now">اولویت و شروع فوری</string>
+    <string name="action_pause_short">توقف</string>
+    <string name="action_resume_short">ادامه</string>
+    <string name="action_resume_all">ادامه همه</string>
+    <string name="action_clear_done">پاک‌سازی انجام‌شده‌ها</string>
+    <string name="action_start_download">شروع دانلود</string>
+    <string name="action_queue_batch">افزودن به صف</string>
+    <string name="action_add_url">افزودن لینک دانلود</string>
+
+    <!-- Notifications -->
+    <string name="notification_channel_name">دانلودهای فعال</string>
+    <string name="notification_channel_desc">نمایش پیشرفت زنده و سرعت برای دانلودهای چنداتصاله فعال.</string>
+    <string name="notification_alerts_channel_name">هشدارهای دانلود</string>
+    <string name="notification_alerts_channel_desc">اطلاع‌رسانی هنگام تکمیل یا خطای دانلودها در پس‌زمینه.</string>
+    <string name="notif_engine_title">موتور انتقال پریزم DM</string>
+    <string name="notif_connecting">در حال اتصال به بخش‌ها…</string>
+    <string name="notif_active_count">%1$d انتقال فعال</string>
+    <string name="notif_active_with_queued">%1$d انتقال فعال • %2$d در صف</string>
+    <string name="notif_eta">زمان باقیمانده %1$s</string>
+    <string name="notif_complete_title">دانلود کامل شد</string>
+    <string name="notif_failed_title">خطا در دانلود</string>
+
+    <!-- Statuses & Priorities & Categories -->
+    <string name="status_queued">در صف</string>
+    <string name="status_probing">در حال اتصال</string>
+    <string name="status_downloading">در حال دانلود</string>
+    <string name="status_paused">متوقف</string>
+    <string name="status_completed">تکمیل شده</string>
+    <string name="status_failed">ناموفق</string>
+
+    <string name="priority_low">کم</string>
+    <string name="priority_normal">عادی</string>
+    <string name="priority_high">بالا</string>
+
+    <string name="cat_all">همه</string>
+    <string name="cat_media">رسانه</string>
+    <string name="cat_documents">اسناد</string>
+    <string name="cat_archives">آرشیو</string>
+    <string name="cat_programs">برنامه‌ها</string>
+    <string name="cat_other">سایر</string>
+
+    <string name="filter_all">همه</string>
+    <string name="filter_active">فعال</string>
+    <string name="filter_paused">متوقف</string>
+    <string name="filter_done">انجام‌شده</string>
+
+    <!-- Downloads Screen -->
+    <string name="aggregate_throughput">سرعت کل انتقال</string>
+    <string name="search_placeholder">جستجوی نام فایل یا نشانی…</string>
+    <string name="label_active">فعال</string>
+    <string name="label_queued">در صف</string>
+    <string name="label_completed">تکمیل‌شده</string>
+    <string name="wifi_only_chip">فقط وای‌فای</string>
+    <string name="any_net_chip">همه شبکه‌ها</string>
+    <string name="wifi_waiting_count">وای‌فای قطع است • %1$d دانلود در انتظار اتصال وای‌فای</string>
+    <string name="wifi_waiting_idle">حالت فقط وای‌فای فعال است • برای شروع به وای‌فای متصل شوید</string>
+    <string name="empty_queue_title">آماده انتقال‌های پرسرعت</string>
+    <string name="empty_queue_subtitle">نشانی مستقیم فایل را وارد کنید، فهرست گروهی بیفزایید یا لینک‌ها را از مرورگر داخلی شکار کنید.</string>
+    <string name="empty_filtered_title">موردی یافت نشد</string>
+    <string name="empty_filtered_subtitle">فیلتر وضعیت، دسته‌بندی یا عبارت جستجو را تغییر دهید.</string>
+
+    <!-- New Download & Detail Sheets -->
+    <string name="sheet_new_title">انتقال پرسرعت جدید</string>
+    <string name="mode_single_url">تک لینک</string>
+    <string name="mode_batch_import">ورود گروهی</string>
+    <string name="url_input_label">نشانی مستقیم دانلود (HTTP/HTTPS)</string>
+    <string name="filename_input_label">ذخیره با نام (اختیاری)</string>
+    <string name="filename_input_placeholder">تشخیص خودکار از سرور</string>
+    <string name="batch_input_label">چسباندن چند لینک (در هر خط یک نشانی)</string>
+    <string name="probing_status">در حال بررسی هدرهای سرور و قابلیت بخش‌بندی…</string>
+    <string name="probe_multi_supported">شتاب‌دهی چندبخشی پشتیبانی می‌شود (HTTP 206)</string>
+    <string name="probe_single_stream">سرور تک‌جریانی (بدون پشتیبانی Range)</string>
+    <string name="probe_size_mime">حجم: %1$s • %2$s</string>
+    <string name="parallel_connections">اتصالات موازی</string>
+    <string name="segments_count">%1$d بخش</string>
+    <string name="queue_priority">اولویت صف</string>
+    <string name="bandwidth_limit">محدودیت پهنای باند</string>
+    <string name="cap_unlimited">نامحدود</string>
+    <string name="detail_progress">پیشرفت</string>
+    <string name="detail_mime">نوع MIME</string>
+    <string name="detail_range_accel">شتاب‌دهی بخشی</string>
+    <string name="detail_range_enabled">فعال (%1$d بخش)</string>
+    <string name="detail_range_single">تک‌جریانی</string>
+    <string name="detail_live_speed">سرعت لحظه‌ای</string>
+    <string name="detail_eta">زمان باقیمانده</string>
+    <string name="detail_source_url">نشانی منبع</string>
+    <string name="segment_map_title">نقشه بخش‌ها (%1$d اتصال)</string>
+    <string name="segment_thread">رشته #%1$d</string>
+    <string name="per_transfer_cap">محدودیت سرعت این دانلود</string>
+    <string name="integrity_title">تایید یکپارچگی (SHA-256)</string>
+    <string name="compare_sha256">مقایسه با مقدار SHA-256 مورد انتظار</string>
+    <string name="checksum_match">هش تایید شد: تطابق دقیق</string>
+    <string name="checksum_mismatch">عدم تطابق هش!</string>
+    <string name="computing_sha256">در حال محاسبه SHA-256…</string>
+    <string name="compute_sha256">محاسبه هش SHA-256</string>
+    <string name="pause_transfer">توقف انتقال</string>
+    <string name="resume_transfer">ادامه انتقال</string>
+    <string name="export_public_downloads">ذخیره نسخه در Downloads/PrismDM</string>
+    <string name="saved_public_downloads">در Downloads/PrismDM ذخیره شد</string>
+
+    <!-- Browser Screen -->
+    <string name="browser_url_placeholder">جستجو در گوگل یا وارد کردن نشانی</string>
+    <string name="grabbed_links_label">لینک‌های شکارشده</string>
+    <string name="captured_links_title">لینک‌های یافت‌شده در صفحه (%1$d)</string>
+    <string name="select_all">انتخاب همه</string>
+    <string name="clear_all">پاک کردن</string>
+    <string name="queue_selected_count">افزودن %1$d مورد به صف</string>
+
+    <!-- Telemetry Screen -->
+    <string name="live_network_bandwidth">پهنای باند زنده شبکه</string>
+    <string name="peak_60s">اوج (۶۰ ثانیه)</string>
+    <string name="active_sockets">سوکت‌های فعال</string>
+    <string name="active_tasks_sub">%1$d دانلود فعال</string>
+    <string name="total_transferred">کل حجم منتقل‌شده</string>
+    <string name="completed_count_sub">%1$d تکمیل‌شده</string>
+    <string name="storage_by_category">فضای اشغال‌شده بر اساس دسته</string>
+
+    <!-- Settings Screen -->
+    <string name="settings_engine_title">موتور چنداتصاله</string>
+    <string name="settings_default_threads">تعداد بخش‌های موازی پیش‌فرض</string>
+    <string name="settings_threads_count">%1$d رشته</string>
+    <string name="settings_threads_desc">فایل‌های پشتیبانی‌شده را به اتصالات موازی HTTP تقسیم می‌کند.</string>
+    <string name="settings_max_concurrent">حداکثر دانلودهای هم‌زمان</string>
+    <string name="settings_concurrent_count">%1$d فعال</string>
+    <string name="settings_global_speed_limit">محدودیت سرعت سراسری</string>
+    <string name="settings_wifi_only_title">فقط وای‌فای و اترنت</string>
+    <string name="settings_wifi_only_desc">توقف خودکار و تعویق دانلودها روی اینترنت سیم‌کارت.</string>
+    <string name="settings_auto_export_title">ذخیره خودکار در Downloads/PrismDM</string>
+    <string name="settings_auto_export_desc">انتقال خودکار فایل‌های کامل‌شده به پوشه دانلود سیستم.</string>
+    <string name="settings_appearance_title">ظاهر برنامه</string>
+    <string name="theme_dark">تیره</string>
+    <string name="theme_light">روشن</string>
+    <string name="theme_system">سیستم</string>
+    <string name="settings_language_title">زبان برنامه</string>
+    <string name="lang_system">سیستم</string>
+    <string name="lang_english">English</string>
+    <string name="lang_persian">فارسی</string>
+
+    <!-- Events / Errors -->
+    <string name="msg_added_queue">به صف دانلود اضافه شد (اولویت %1$s)</string>
+    <string name="msg_invalid_urls">هیچ نشانی HTTP/HTTPS معتبری یافت نشد</string>
+    <string name="msg_queued_batch">%1$d دانلود در صف قرار گرفت</string>
+    <string name="msg_priority_set">اولویت روی %1$s تنظیم شد</string>
+    <string name="msg_prioritized_front">در ابتدای صف قرار گرفت</string>
+    <string name="msg_paused_all">همه انتقال‌های فعال متوقف شدند</string>
+    <string name="msg_resumed_all">انتقال‌های متوقف‌شده ادامه یافتند</string>
+    <string name="msg_speed_cap_removed">محدودیت سرعت برداشته شد</string>
+    <string name="msg_speed_capped">سرعت به %1$d کیلوبایت/ثانیه محدود شد</string>
+    <string name="msg_removed_download">دانلود حذف شد</string>
+    <string name="msg_cleared_completed">تاریخچه دانلودهای کامل‌شده پاک شد</string>
+    <string name="msg_sha256_computed">هش SHA-256 محاسبه شد</string>
+    <string name="msg_file_not_found">فایل در حافظه یافت نشد</string>
+    <string name="msg_saved_downloads">در Downloads/PrismDM ذخیره شد</string>
+    <string name="msg_export_failed">خطا در ذخیره فایل</string>
+    <string name="msg_no_app_open">برنامه‌ای برای باز کردن این فایل یافت نشد</string>
+    <string name="err_waiting_wifi">در انتظار اتصال وای‌فای</string>
+
+    <!-- Accessibility & Presets -->
+    <string name="cd_paste_url">چسباندن نشانی</string>
+    <string name="cd_inspect_url">بررسی نشانی</string>
+    <string name="cd_delete_download">حذف دانلود</string>
+    <string name="cd_back">بازگشت</string>
+    <string name="cd_forward">جلو</string>
+    <string name="cd_reload_page">بارگذاری مجدد صفحه</string>
+    <string name="cd_home_google">صفحه اصلی گوگل</string>
+    <string name="cd_search_web">جستجو یا رفتن</string>
+    <string name="cd_clear_url">پاک کردن نشانی</string>
+    <string name="cd_captured_links">لینک‌های شکارشده</string>
+    <string name="bookmark_google">گوگل</string>
+    <string name="bookmark_debian_mirrors">آینه‌های دبیان</string>
+    <string name="bookmark_github_releases">انتشارهای گیت‌هاب</string>
+    <string name="cd_empty_illustration">تصویر موتور دانلود پریزم</string>
+</resources>

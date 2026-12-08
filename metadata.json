@@ -1,0 +1,8 @@
+{
+  "name": "Remix Remix Prism DM",
+  "description": "Multi-connection download manager with segmented acceleration, crash-safe pause/resume, bandwidth throttling, and smart file categorization.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

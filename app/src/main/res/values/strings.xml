@@ -1,0 +1,194 @@
+<resources>
+    <string name="app_name">Prism DM</string>
+    <string name="nav_downloads">Downloads</string>
+    <string name="nav_grabber">Browser</string>
+    <string name="nav_telemetry">Telemetry</string>
+    <string name="nav_settings">Engine</string>
+
+    <!-- Actions -->
+    <string name="action_add_download">New Download</string>
+    <string name="action_batch_add">Batch Import</string>
+    <string name="action_pause">Pause</string>
+    <string name="action_resume">Resume</string>
+    <string name="action_retry">Retry</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_open">Open File</string>
+    <string name="action_open_short">Open</string>
+    <string name="action_share">Share</string>
+    <string name="action_export">Save to Downloads</string>
+    <string name="action_verify_hash">Verify SHA-256</string>
+    <string name="action_prioritize">Prioritize</string>
+    <string name="action_prioritize_now">Prioritize &amp; Start Now</string>
+    <string name="action_pause_short">Pause</string>
+    <string name="action_resume_short">Resume</string>
+    <string name="action_resume_all">Resume All</string>
+    <string name="action_clear_done">Clear Done</string>
+    <string name="action_start_download">Start Download</string>
+    <string name="action_queue_batch">Queue Batch</string>
+    <string name="action_add_url">Add Download URL</string>
+
+    <!-- Notifications -->
+    <string name="notification_channel_name">Active Downloads</string>
+    <string name="notification_channel_desc">Shows live progress and speed for active multi-connection downloads.</string>
+    <string name="notification_alerts_channel_name">Download Alerts</string>
+    <string name="notification_alerts_channel_desc">Notifies when background downloads complete or fail.</string>
+    <string name="notif_engine_title">Prism DM Transfer Engine</string>
+    <string name="notif_connecting">Connecting to segments…</string>
+    <string name="notif_active_count">%1$d active transfers</string>
+    <string name="notif_active_with_queued">%1$d active transfers • %2$d queued</string>
+    <string name="notif_eta">ETA %1$s</string>
+    <string name="notif_complete_title">Download Complete</string>
+    <string name="notif_failed_title">Download Failed</string>
+
+    <!-- Statuses & Priorities & Categories -->
+    <string name="status_queued">Queued</string>
+    <string name="status_probing">Connecting</string>
+    <string name="status_downloading">Downloading</string>
+    <string name="status_paused">Paused</string>
+    <string name="status_completed">Completed</string>
+    <string name="status_failed">Failed</string>
+
+    <string name="priority_low">Low</string>
+    <string name="priority_normal">Normal</string>
+    <string name="priority_high">High</string>
+
+    <string name="cat_all">All</string>
+    <string name="cat_media">Media</string>
+    <string name="cat_documents">Docs</string>
+    <string name="cat_archives">Archives</string>
+    <string name="cat_programs">Programs</string>
+    <string name="cat_other">Other</string>
+
+    <string name="filter_all">All</string>
+    <string name="filter_active">Active</string>
+    <string name="filter_paused">Paused</string>
+    <string name="filter_done">Done</string>
+
+    <!-- Downloads Screen -->
+    <string name="aggregate_throughput">AGGREGATE THROUGHPUT</string>
+    <string name="search_placeholder">Search filename or URL…</string>
+    <string name="label_active">Active</string>
+    <string name="label_queued">Queued</string>
+    <string name="label_completed">Completed</string>
+    <string name="wifi_only_chip">Wi-Fi Only</string>
+    <string name="any_net_chip">Any Net</string>
+    <string name="wifi_waiting_count">Wi-Fi disconnected • %1$d transfer(s) waiting for Wi-Fi</string>
+    <string name="wifi_waiting_idle">Wi-Fi Only mode active • Connect to Wi-Fi to start transfers</string>
+    <string name="empty_queue_title">Ready for High-Speed Transfers</string>
+    <string name="empty_queue_subtitle">Paste any direct URL, import a batch list, or capture links in the built-in browser to accelerate with multi-connection segments.</string>
+    <string name="empty_filtered_title">No Matching Transfers</string>
+    <string name="empty_filtered_subtitle">Try adjusting your queue status, category filter, or search text.</string>
+
+    <!-- New Download & Detail Sheets -->
+    <string name="sheet_new_title">New Accelerated Transfer</string>
+    <string name="mode_single_url">Single URL</string>
+    <string name="mode_batch_import">Batch Import</string>
+    <string name="url_input_label">Direct Download URL (HTTP/HTTPS)</string>
+    <string name="filename_input_label">Save As Filename (Optional)</string>
+    <string name="filename_input_placeholder">Auto-detected from server</string>
+    <string name="batch_input_label">Paste Multiple URLs (One per line)</string>
+    <string name="probing_status">Inspecting server headers &amp; range support…</string>
+    <string name="probe_multi_supported">Multi-Segment Acceleration Supported (HTTP 206)</string>
+    <string name="probe_single_stream">Single-Stream Server (No Range Header)</string>
+    <string name="probe_size_mime">Size: %1$s • %2$s</string>
+    <string name="parallel_connections">Parallel Connections</string>
+    <string name="segments_count">%1$d segments</string>
+    <string name="queue_priority">Queue Priority</string>
+    <string name="bandwidth_limit">Bandwidth Limit</string>
+    <string name="cap_unlimited">Unlimited</string>
+    <string name="detail_progress">Progress</string>
+    <string name="detail_mime">MIME Type</string>
+    <string name="detail_range_accel">Range Acceleration</string>
+    <string name="detail_range_enabled">Enabled (%1$d segments)</string>
+    <string name="detail_range_single">Single stream</string>
+    <string name="detail_live_speed">Live Speed</string>
+    <string name="detail_eta">ETA</string>
+    <string name="detail_source_url">Source URL</string>
+    <string name="segment_map_title">Segment Map (%1$d Connections)</string>
+    <string name="segment_thread">Thread #%1$d</string>
+    <string name="per_transfer_cap">Per-Transfer Bandwidth Cap</string>
+    <string name="integrity_title">Integrity Verification (SHA-256)</string>
+    <string name="compare_sha256">Compare against expected SHA-256</string>
+    <string name="checksum_match">Checksum Verified: Exact Match</string>
+    <string name="checksum_mismatch">Checksum Mismatch!</string>
+    <string name="computing_sha256">Computing SHA-256…</string>
+    <string name="compute_sha256">Compute SHA-256 Hash</string>
+    <string name="pause_transfer">Pause Transfer</string>
+    <string name="resume_transfer">Resume Transfer</string>
+    <string name="export_public_downloads">Save Copy to Public Downloads/PrismDM</string>
+    <string name="saved_public_downloads">Saved to Public Downloads/PrismDM</string>
+
+    <!-- Browser Screen -->
+    <string name="browser_url_placeholder">Search Google or enter URL</string>
+    <string name="grabbed_links_label">Grabbed Links</string>
+    <string name="captured_links_title">Captured Page Links (%1$d)</string>
+    <string name="select_all">Select All</string>
+    <string name="clear_all">Clear All</string>
+    <string name="queue_selected_count">Queue %1$d Selected</string>
+
+    <!-- Telemetry Screen -->
+    <string name="live_network_bandwidth">LIVE NETWORK BANDWIDTH</string>
+    <string name="peak_60s">PEAK (60s)</string>
+    <string name="active_sockets">Active Sockets</string>
+    <string name="active_tasks_sub">%1$d active tasks</string>
+    <string name="total_transferred">Total Transferred</string>
+    <string name="completed_count_sub">%1$d completed</string>
+    <string name="storage_by_category">Storage by Category</string>
+
+    <!-- Settings Screen -->
+    <string name="settings_engine_title">Multi-Connection Engine</string>
+    <string name="settings_default_threads">Default Parallel Segments</string>
+    <string name="settings_threads_count">%1$d threads</string>
+    <string name="settings_threads_desc">Splits supported files across parallel HTTP byte-range sockets.</string>
+    <string name="settings_max_concurrent">Max Concurrent Downloads</string>
+    <string name="settings_concurrent_count">%1$d active</string>
+    <string name="settings_global_speed_limit">Global Speed Limit</string>
+    <string name="settings_wifi_only_title">Wi-Fi &amp; Ethernet Only</string>
+    <string name="settings_wifi_only_desc">Automatically pause and defer queued transfers on cellular networks.</string>
+    <string name="settings_auto_export_title">Auto-Save to Downloads/PrismDM</string>
+    <string name="settings_auto_export_desc">Automatically export completed files to the system Downloads folder.</string>
+    <string name="settings_appearance_title">Appearance</string>
+    <string name="theme_dark">Dark</string>
+    <string name="theme_light">Light</string>
+    <string name="theme_system">System</string>
+    <string name="settings_language_title">Language</string>
+    <string name="lang_system">System</string>
+    <string name="lang_english">English</string>
+    <string name="lang_persian">فارسی</string>
+
+    <!-- Events / Errors -->
+    <string name="msg_added_queue">Added to download queue (%1$s priority)</string>
+    <string name="msg_invalid_urls">No valid HTTP/HTTPS URLs found</string>
+    <string name="msg_queued_batch">Queued %1$d download(s)</string>
+    <string name="msg_priority_set">Priority set to %1$s</string>
+    <string name="msg_prioritized_front">Prioritized to front of queue</string>
+    <string name="msg_paused_all">Paused all active transfers</string>
+    <string name="msg_resumed_all">Resumed paused transfers</string>
+    <string name="msg_speed_cap_removed">Removed speed cap</string>
+    <string name="msg_speed_capped">Speed capped at %1$d KB/s</string>
+    <string name="msg_removed_download">Removed download</string>
+    <string name="msg_cleared_completed">Cleared completed history</string>
+    <string name="msg_sha256_computed">SHA-256 computed</string>
+    <string name="msg_file_not_found">File not found on disk</string>
+    <string name="msg_saved_downloads">Saved to Downloads/PrismDM</string>
+    <string name="msg_export_failed">Could not export file</string>
+    <string name="msg_no_app_open">No app found to open this file</string>
+    <string name="err_waiting_wifi">Waiting for Wi-Fi connection</string>
+
+    <!-- Accessibility & Presets -->
+    <string name="cd_paste_url">Paste URL</string>
+    <string name="cd_inspect_url">Inspect URL</string>
+    <string name="cd_delete_download">Delete download</string>
+    <string name="cd_back">Back</string>
+    <string name="cd_forward">Forward</string>
+    <string name="cd_reload_page">Reload page</string>
+    <string name="cd_home_google">Google Home</string>
+    <string name="cd_search_web">Search or Go</string>
+    <string name="cd_clear_url">Clear address</string>
+    <string name="cd_captured_links">Captured links</string>
+    <string name="bookmark_google">Google</string>
+    <string name="bookmark_debian_mirrors">Debian Mirrors</string>
+    <string name="bookmark_github_releases">GitHub Releases</string>
+    <string name="cd_empty_illustration">Prism download engine illustration</string>
+</resources>
